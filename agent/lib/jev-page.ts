@@ -189,7 +189,7 @@ export const jevPageHtml = String.raw`<!doctype html>
           <h2>Context</h2>
           <p class="hint">Text the questions are about. Image names, such as photo, can be wrapped in backticks inside a question.</p>
         </div>
-        <textarea id="state" name="state">BuyLead title: 25 HP Submersible Pump, 3 phase. Mapped MCAT: Submersible Pumps</textarea>
+        <textarea id="state" name="state">I want to find the images uploaded by Sellers contains text or not or usable spec or not that we can directly use to suggest the correct option for ai ISQ</textarea>
       </section>
       <section>
         <div>
@@ -227,24 +227,16 @@ export const jevPageHtml = String.raw`<!doctype html>
     var questions = [
       {
         uid: "q1",
-        id: "title_matches_mcat",
-        type: "noul",
-        instructions: "Does the title match the mapped MCAT?",
-        options: []
-      },
-      {
-        uid: "q2",
-        id: "lead_quality",
-        type: "score",
-        instructions: "How specific is the requirement?",
+        id: "question_0",
+        type: "choice",
+        instructions: "Does the product image uploaded by Seller consists text that can be used for Suggesting the product specification,",
         options: [
-          { name: "vague", description: "" },
-          { name: "partial", description: "" },
-          { name: "specific", description: "" }
+          { name: "0", description: "False, This doesn't contains Text" },
+          { name: "1", description: "True, Yes It contains Usable Text" }
         ]
       }
     ];
-    var uidN = 3;
+    var uidN = 2;
     var colors = ["#ef6a32", "#0c6b52", "#1d4ed8", "#a16207"];
 
     function esc(value) {
