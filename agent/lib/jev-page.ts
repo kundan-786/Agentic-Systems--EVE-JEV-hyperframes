@@ -177,7 +177,7 @@ export const jevPageHtml = String.raw`<!doctype html>
 <body>
   <header>
     <div>
-      <p class="eyebrow">TypeSafe · OpenRouter</p>
+      <p class="eyebrow">TypeSafe · JEV : Image Capabilities</p>
       <h1>JEV questions</h1>
     </div>
     <div class="model">typesafe/jev-1.14</div>
