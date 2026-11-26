@@ -1,0 +1,488 @@
+[
+  {
+    "id": "w0",
+    "text": "Sirf",
+    "start": 0.08,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "though,",
+    "start": 0.48,
+    "end": 1.12
+  },
+  {
+    "id": "w2",
+    "text": "system",
+    "start": 1.92,
+    "end": 2
+  },
+  {
+    "id": "w3",
+    "text": "design",
+    "start": 2.16,
+    "end": 2.32
+  },
+  {
+    "id": "w4",
+    "text": "interview",
+    "start": 3.12,
+    "end": 3.36
+  },
+  {
+    "id": "w5",
+    "text": "crack.",
+    "start": 3.6,
+    "end": 4.4
+  },
+  {
+    "id": "w6",
+    "text": "System",
+    "start": 4.56,
+    "end": 4.8
+  },
+  {
+    "id": "w7",
+    "text": "design",
+    "start": 4.8,
+    "end": 4.96
+  },
+  {
+    "id": "w8",
+    "text": "those",
+    "start": 5.28,
+    "end": 5.44
+  },
+  {
+    "id": "w9",
+    "text": "parts.",
+    "start": 5.52,
+    "end": 6.08
+  },
+  {
+    "id": "w10",
+    "text": "Low",
+    "start": 6.24,
+    "end": 6.4
+  },
+  {
+    "id": "w11",
+    "text": "level",
+    "start": 6.4,
+    "end": 6.72
+  },
+  {
+    "id": "w12",
+    "text": "design",
+    "start": 6.72,
+    "end": 6.88
+  },
+  {
+    "id": "w13",
+    "text": "or",
+    "start": 6.96,
+    "end": 7.12
+  },
+  {
+    "id": "w14",
+    "text": "high",
+    "start": 7.12,
+    "end": 7.28
+  },
+  {
+    "id": "w15",
+    "text": "level",
+    "start": 7.28,
+    "end": 7.52
+  },
+  {
+    "id": "w16",
+    "text": "design.",
+    "start": 7.52,
+    "end": 7.84
+  },
+  {
+    "id": "w17",
+    "text": "Low",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "id": "w18",
+    "text": "level",
+    "start": 8.08,
+    "end": 8.24
+  },
+  {
+    "id": "w19",
+    "text": "design",
+    "start": 8.24,
+    "end": 8.4
+  },
+  {
+    "id": "w20",
+    "text": "can",
+    "start": 8.48,
+    "end": 8.56
+  },
+  {
+    "id": "w21",
+    "text": "be",
+    "start": 8.8,
+    "end": 8.8
+  },
+  {
+    "id": "w22",
+    "text": "oops",
+    "start": 9.36,
+    "end": 9.6
+  },
+  {
+    "id": "w23",
+    "text": "concepts,",
+    "start": 9.68,
+    "end": 10.48
+  },
+  {
+    "id": "w24",
+    "text": "design",
+    "start": 11.04,
+    "end": 11.28
+  },
+  {
+    "id": "w25",
+    "text": "patterns,",
+    "start": 11.36,
+    "end": 11.84
+  },
+  {
+    "id": "w26",
+    "text": "or",
+    "start": 11.84,
+    "end": 12
+  },
+  {
+    "id": "w27",
+    "text": "questions",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "id": "w28",
+    "text": "solve",
+    "start": 12.88,
+    "end": 13.12
+  },
+  {
+    "id": "w29",
+    "text": "the",
+    "start": 13.6,
+    "end": 13.6
+  },
+  {
+    "id": "w30",
+    "text": "low",
+    "start": 14.32,
+    "end": 14.48
+  },
+  {
+    "id": "w31",
+    "text": "level",
+    "start": 14.48,
+    "end": 14.72
+  },
+  {
+    "id": "w32",
+    "text": "design",
+    "start": 14.72,
+    "end": 14.88
+  },
+  {
+    "id": "w33",
+    "text": "master.",
+    "start": 15.2,
+    "end": 15.92
+  },
+  {
+    "id": "w34",
+    "text": "Simple",
+    "start": 19.36,
+    "end": 19.68
+  },
+  {
+    "id": "w35",
+    "text": "concepts",
+    "start": 19.68,
+    "end": 20
+  },
+  {
+    "id": "w36",
+    "text": "say",
+    "start": 20.12,
+    "end": 20.2
+  },
+  {
+    "id": "w37",
+    "text": "bad",
+    "start": 20.76,
+    "end": 20.92
+  },
+  {
+    "id": "w38",
+    "text": "yeah",
+    "start": 21,
+    "end": 21.16
+  },
+  {
+    "id": "w39",
+    "text": "are",
+    "start": 21.2,
+    "end": 21.28
+  },
+  {
+    "id": "w40",
+    "text": "questions",
+    "start": 21.52,
+    "end": 21.76
+  },
+  {
+    "id": "w41",
+    "text": "and",
+    "start": 22.32,
+    "end": 22.48
+  },
+  {
+    "id": "w42",
+    "text": "edge",
+    "start": 23.12,
+    "end": 23.36
+  },
+  {
+    "id": "w43",
+    "text": "cases.",
+    "start": 23.36,
+    "end": 24
+  },
+  {
+    "id": "w44",
+    "text": "Edge",
+    "start": 24.12,
+    "end": 24.28
+  },
+  {
+    "id": "w45",
+    "text": "cases",
+    "start": 24.36,
+    "end": 24.6
+  },
+  {
+    "id": "w46",
+    "text": "both",
+    "start": 24.68,
+    "end": 24.84
+  },
+  {
+    "id": "w47",
+    "text": "of",
+    "start": 24.92,
+    "end": 25
+  },
+  {
+    "id": "w48",
+    "text": "the",
+    "start": 25,
+    "end": 25.08
+  },
+  {
+    "id": "w49",
+    "text": "important",
+    "start": 25.16,
+    "end": 25.24
+  },
+  {
+    "id": "w50",
+    "text": "fundamental",
+    "start": 26.04,
+    "end": 26.44
+  },
+  {
+    "id": "w51",
+    "text": "deep",
+    "start": 26.44,
+    "end": 26.68
+  },
+  {
+    "id": "w52",
+    "text": "dive",
+    "start": 26.68,
+    "end": 26.84
+  },
+  {
+    "id": "w53",
+    "text": "skill.",
+    "start": 26.92,
+    "end": 27.48
+  },
+  {
+    "id": "w54",
+    "text": "System",
+    "start": 27.56,
+    "end": 27.72
+  },
+  {
+    "id": "w55",
+    "text": "design",
+    "start": 27.8,
+    "end": 27.96
+  },
+  {
+    "id": "w56",
+    "text": "come",
+    "start": 28.04,
+    "end": 28.12
+  },
+  {
+    "id": "w57",
+    "text": "in",
+    "start": 28.2,
+    "end": 28.28
+  },
+  {
+    "id": "w58",
+    "text": "free",
+    "start": 28.44,
+    "end": 28.6
+  },
+  {
+    "id": "w59",
+    "text": "roadmap",
+    "start": 28.6,
+    "end": 28.92
+  },
+  {
+    "id": "w60",
+    "text": "or",
+    "start": 29.64,
+    "end": 29.72
+  },
+  {
+    "id": "w61",
+    "text": "free",
+    "start": 29.8,
+    "end": 30.04
+  },
+  {
+    "id": "w62",
+    "text": "resources",
+    "start": 30.04,
+    "end": 30.28
+  },
+  {
+    "id": "w63",
+    "text": "banarkey.",
+    "start": 30.44,
+    "end": 31.08
+  },
+  {
+    "id": "w64",
+    "text": "Comment",
+    "start": 31.2,
+    "end": 31.36
+  },
+  {
+    "id": "w65",
+    "text": "on",
+    "start": 31.84,
+    "end": 31.92
+  },
+  {
+    "id": "w66",
+    "text": "system",
+    "start": 31.92,
+    "end": 32
+  },
+  {
+    "id": "w67",
+    "text": "design.",
+    "start": 32.16,
+    "end": 32.48
+  },
+  {
+    "id": "w68",
+    "text": "Sari",
+    "start": 32.56,
+    "end": 32.72
+  },
+  {
+    "id": "w69",
+    "text": "detail",
+    "start": 32.88,
+    "end": 33.04
+  },
+  {
+    "id": "w70",
+    "text": "to",
+    "start": 33.12,
+    "end": 33.2
+  },
+  {
+    "id": "w71",
+    "text": "my",
+    "start": 33.28,
+    "end": 33.36
+  },
+  {
+    "id": "w72",
+    "text": "DM,",
+    "start": 33.52,
+    "end": 34.24
+  },
+  {
+    "id": "w73",
+    "text": "follow",
+    "start": 34.4,
+    "end": 34.56
+  },
+  {
+    "id": "w74",
+    "text": "Jarur",
+    "start": 34.64,
+    "end": 34.96
+  },
+  {
+    "id": "w75",
+    "text": "Karlina,",
+    "start": 35.04,
+    "end": 35.44
+  },
+  {
+    "id": "w76",
+    "text": "like",
+    "start": 35.6,
+    "end": 35.68
+  },
+  {
+    "id": "w77",
+    "text": "or",
+    "start": 35.84,
+    "end": 35.92
+  },
+  {
+    "id": "w78",
+    "text": "save",
+    "start": 35.92,
+    "end": 36.16
+  },
+  {
+    "id": "w79",
+    "text": "Karliji's",
+    "start": 36.16,
+    "end": 36.8
+  },
+  {
+    "id": "w80",
+    "text": "video.",
+    "start": 36.8,
+    "end": 37.36
+  }
+]

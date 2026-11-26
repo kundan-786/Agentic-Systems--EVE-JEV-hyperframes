@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #ed-ground {
+      position: absolute;
+      inset: 0;
+      background: #07070a;
+    }
+    #ed-content {
+      position: absolute;
+      inset: 0;
+    }
+    #ed-tag {
+      position: absolute;
+      left: 70px;
+      top: 120px;
+      height: 78px;
+      padding: 0 36px;
+      border-radius: 20px;
+      background: #e31c23;
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      border: 5px solid #ffffff;
+    }
+    #ed-list {
+      position: absolute;
+      left: 60px;
+      top: 230px;
+      width: 960px;
+    }
+    .ed-card {
+      min-height: 96px;
+      margin-bottom: 14px;
+      padding: 18px 22px 18px 28px;
+      border-radius: 18px;
+      background: #15151b;
+      color: #f6f1e7;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.2;
+      border-left: 10px solid #ffe54a;
+    }
+    #ed-note {
+      position: absolute;
+      left: 70px;
+      top: 1160px;
+      width: 940px;
+      color: #ffe54a;
+      font-size: 36px;
+      font-weight: 800;
+    }
+  </style>
+  <div data-hf-id="hf-7fu6" id="root" data-composition-id="edge" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-2iv2" id="ed-ground"></div>
+    <div data-hf-id="hf-yytu" id="ed-content">
+      <div data-hf-id="hf-whgj" id="ed-tag">Edge cases · both sides</div>
+      <div data-hf-id="hf-ibr3" id="ed-list">
+        <div data-hf-id="hf-d93o" class="ed-card">What happens if your cache goes down?</div>
+        <div data-hf-id="hf-3sin" class="ed-card">How do you prevent a cache stampede?</div>
+        <div data-hf-id="hf-s2cd" class="ed-card">What if Kafka or the queue is unavailable?</div>
+        <div data-hf-id="hf-uh30" class="ed-card">How do you handle duplicate messages?</div>
+        <div data-hf-id="hf-wn4s" class="ed-card">What happens if the primary DB goes down?</div>
+        <div data-hf-id="hf-7xvo" class="ed-card">How do you avoid hot partitions?</div>
+        <div data-hf-id="hf-7nk3" class="ed-card">How do you handle millions of WebSockets?</div>
+        <div data-hf-id="hf-qu0m" class="ed-card">What changes when traffic suddenly spikes?</div>
+      </div>
+      <div data-hf-id="hf-x3ue" id="ed-note">This is the deep-dive skill.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#ed-tag", { x: -400, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.04);
+      tl.fromTo(".ed-card", { opacity: 0, x: 80, filter: "blur(8px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.16 }, 0.28);
+      tl.fromTo("#ed-note", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 2.0);
+      tl.to("#ed-content", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 4.9);
+
+      window.__timelines["edge"] = tl;
+    })();
+  </script>
+</template>

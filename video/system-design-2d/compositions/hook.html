@@ -1,0 +1,137 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #hk-ground {
+      position: absolute;
+      inset: 0;
+      background: #f3f0e8;
+    }
+    #hk-content {
+      position: absolute;
+      inset: 0;
+    }
+    #hk-chip {
+      position: absolute;
+      left: 70px;
+      top: 220px;
+      width: 940px;
+      height: 110px;
+      border-radius: 55px;
+      background: #ffe54a;
+      color: #15151b;
+      font-size: 42px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 6px solid #15151b;
+      box-shadow: 10px 10px 0 #15151b;
+    }
+    #hk-line {
+      position: absolute;
+      left: 70px;
+      top: 370px;
+      width: 940px;
+      text-align: center;
+      color: #15151b;
+      font-size: 92px;
+      font-weight: 800;
+      line-height: 1.05;
+    }
+    #hk-line span {
+      display: inline-block;
+    }
+    #hk-pill {
+      position: absolute;
+      left: 90px;
+      top: 590px;
+      width: 900px;
+      height: 140px;
+      border-radius: 32px;
+      background: #ff2d8a;
+      color: #ffffff;
+      font-size: 72px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 6px solid #15151b;
+      box-shadow: 10px 10px 0 #15151b;
+    }
+    #hk-weeks {
+      position: absolute;
+      left: 140px;
+      top: 780px;
+      width: 800px;
+      height: 52px;
+      display: flex;
+      gap: 12px;
+    }
+    .hk-wk {
+      flex: 1;
+      height: 52px;
+      border-radius: 10px;
+      border: 4px solid #15151b;
+      position: relative;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .hk-fill {
+      position: absolute;
+      inset: 0;
+      background: #3bb39b;
+      transform-origin: 0% 50%;
+    }
+    #hk-wklabel {
+      position: absolute;
+      left: 0;
+      top: 850px;
+      width: 1080px;
+      text-align: center;
+      color: #15151b;
+      font-size: 34px;
+      font-weight: 700;
+    }
+  </style>
+  <div data-hf-id="hf-srfg" id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-gt2a" id="hk-ground"></div>
+    <div data-hf-id="hf-7w1y" id="hk-content">
+      <div data-hf-id="hf-7srt" id="hk-chip" data-var-text="headline">Crack System Design Interviews</div>
+      <div data-hf-id="hf-a0dp" id="hk-line"><span data-hf-id="hf-ojgq" id="hk-w1">Switch</span> <span data-hf-id="hf-f1g6" id="hk-w2">your</span> <span data-hf-id="hf-8c17" id="hk-w3">job</span></div>
+      <div data-hf-id="hf-9ur4" id="hk-pill" data-var-text="subhead">Switch Job in 2 Months</div>
+      <div data-hf-id="hf-ryva" id="hk-weeks">
+        <div data-hf-id="hf-0km2" class="hk-wk"><div data-hf-id="hf-h9f3" class="hk-fill"></div></div>
+        <div data-hf-id="hf-2b9a" class="hk-wk"><div data-hf-id="hf-oqvj" class="hk-fill"></div></div>
+        <div data-hf-id="hf-2pkb" class="hk-wk"><div data-hf-id="hf-ocki" class="hk-fill"></div></div>
+        <div data-hf-id="hf-33vc" class="hk-wk"><div data-hf-id="hf-ny9h" class="hk-fill"></div></div>
+        <div data-hf-id="hf-0bq5" class="hk-wk"><div data-hf-id="hf-qqeo" class="hk-fill"></div></div>
+        <div data-hf-id="hf-0q16" class="hk-wk"><div data-hf-id="hf-qc3n" class="hk-fill"></div></div>
+        <div data-hf-id="hf-14c7" class="hk-wk"><div data-hf-id="hf-pxsm" class="hk-fill"></div></div>
+        <div data-hf-id="hf-1in8" class="hk-wk"><div data-hf-id="hf-pjhl" class="hk-fill"></div></div>
+      </div>
+      <div data-hf-id="hf-rz0u" id="hk-wklabel">8 weeks · one plan</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#hk-chip", { scale: 0.86, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.04);
+      ["#hk-w1", "#hk-w2", "#hk-w3"].forEach((id, i) => {
+        tl.fromTo(id, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out" }, 0.18 + i * 0.09);
+      });
+      tl.fromTo("#hk-pill", { scale: 0.7 }, { scale: 1.06, duration: 0.18, ease: "power2.out" }, 0.42);
+      tl.to("#hk-pill", { scale: 1, duration: 0.36, ease: "back.out(2)" }, 0.6);
+      tl.fromTo(".hk-fill", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", stagger: 0.32 }, 0.85);
+      tl.fromTo("#hk-wklabel", { opacity: 0 }, { opacity: 1, duration: 0.18, ease: "power2.out" }, 1.0);
+      tl.to("#hk-content", { y: -160, opacity: 0, filter: "blur(12px)", duration: 0.24, ease: "power3.in" }, 4.34);
+
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

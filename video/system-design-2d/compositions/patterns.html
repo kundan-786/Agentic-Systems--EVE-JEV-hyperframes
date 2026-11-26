@@ -1,0 +1,89 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #pt-ground {
+      position: absolute;
+      inset: 0;
+      background: #07070a;
+    }
+    #pt-content {
+      position: absolute;
+      inset: 0;
+    }
+    #pt-tag {
+      position: absolute;
+      left: 70px;
+      top: 130px;
+      height: 78px;
+      padding: 0 36px;
+      border-radius: 20px;
+      background: #ffe54a;
+      color: #15151b;
+      font-size: 40px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      border: 5px solid #15151b;
+    }
+    #pt-grid {
+      position: absolute;
+      left: 70px;
+      top: 240px;
+      width: 940px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .pt-chip {
+      width: 462px;
+      height: 86px;
+      border-radius: 16px;
+      background: #15151b;
+      color: #f6f1e7;
+      font-size: 32px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      border: 4px solid #ffe54a;
+    }
+  </style>
+  <div data-hf-id="hf-ydo8" id="root" data-composition-id="patterns" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-0ypj" id="pt-ground"></div>
+    <div data-hf-id="hf-j87t" id="pt-content">
+      <div data-hf-id="hf-u90m" id="pt-tag">+ Design Patterns</div>
+      <div data-hf-id="hf-9qi6" id="pt-grid">
+        <div data-hf-id="hf-zyx2" class="pt-chip">Strategy</div>
+        <div data-hf-id="hf-qwen" class="pt-chip">Factory</div>
+        <div data-hf-id="hf-rfk7" class="pt-chip">Abstract Factory</div>
+        <div data-hf-id="hf-8igy" class="pt-chip">Builder</div>
+        <div data-hf-id="hf-rpuw" class="pt-chip">Singleton</div>
+        <div data-hf-id="hf-tnkq" class="pt-chip">Adapter</div>
+        <div data-hf-id="hf-3g7o" class="pt-chip">Decorator</div>
+        <div data-hf-id="hf-ze9x" class="pt-chip">Observer</div>
+        <div data-hf-id="hf-4vtg" class="pt-chip">State</div>
+        <div data-hf-id="hf-2i40" class="pt-chip">Command</div>
+        <div data-hf-id="hf-fcd9" class="pt-chip">Proxy</div>
+        <div data-hf-id="hf-hck1" class="pt-chip">Chain of Responsibility</div>
+        <div data-hf-id="hf-iqae" class="pt-chip">Composite</div>
+        <div data-hf-id="hf-e9up" class="pt-chip">Facade</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#pt-tag", { scale: 0.5, rotation: -8, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 0.04);
+      tl.fromTo(".pt-chip", { opacity: 0, scale: 0.7, filter: "blur(8px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "back.out(1.5)", stagger: 0.09 }, 0.28);
+      tl.to("#pt-content", { y: -80, opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 3.8);
+
+      window.__timelines["patterns"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html
+  lang="en"
+  data-resolution="portrait"
+  data-composition-variables='[
+    {"id":"paper","type":"color","label":"Paper","default":"#F3F0E8"},
+    {"id":"board","type":"color","label":"Board","default":"#07070A"},
+    {"id":"ink","type":"color","label":"Ink","default":"#15151B"},
+    {"id":"yellow","type":"color","label":"Yellow","default":"#FFE54A"},
+    {"id":"pink","type":"color","label":"Pink","default":"#FF2D8A"},
+    {"id":"red","type":"color","label":"Red","default":"#E31C23"},
+    {"id":"headline","type":"string","label":"Headline","default":"Crack System Design Interviews"},
+    {"id":"subhead","type":"string","label":"Subhead","default":"Switch Job in 2 Months"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--paper, #f3f0e8);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      .scene {
+        z-index: 1;
+      }
+      #presenter {
+        z-index: 10;
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-9ck9"
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="37.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div data-hf-id="hf-99yr" id="hook" class="scene clip" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="4.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-43nh" id="split" class="scene clip" data-composition-id="split" data-composition-src="compositions/split.html" data-start="4.6" data-duration="3.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-5x96" id="oop" class="scene clip" data-composition-id="oop" data-composition-src="compositions/oop.html" data-start="8" data-duration="2.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-7zcu" id="patterns" class="scene clip" data-composition-id="patterns" data-composition-src="compositions/patterns.html" data-start="10.2" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-rc5b" id="lldq" class="scene clip" data-composition-id="lldq" data-composition-src="compositions/lldq.html" data-start="14.2" data-duration="3.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-i366" id="hld" class="scene clip" data-composition-id="hld" data-composition-src="compositions/hld.html" data-start="17.8" data-duration="4.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-33d3" id="edge" class="scene clip" data-composition-id="edge" data-composition-src="compositions/edge.html" data-start="22.4" data-duration="5.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div data-hf-id="hf-rinz" id="cta" class="scene clip" data-composition-id="cta" data-composition-src="compositions/cta.html" data-start="27.5" data-duration="10" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <div data-hf-id="hf-rx7e" id="presenter" class="clip" data-composition-id="presenter" data-composition-src="compositions/presenter.html" data-start="0" data-duration="37.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <audio data-hf-id="hf-jchx" id="narration" class="clip" data-start="0" data-duration="37.38" data-track-index="3" data-volume="1" src="assets/narration.m4a"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

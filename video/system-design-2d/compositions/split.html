@@ -1,0 +1,98 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #sp-ground {
+      position: absolute;
+      inset: 0;
+      background: #07070a;
+    }
+    #sp-content {
+      position: absolute;
+      inset: 0;
+    }
+    #sp-head {
+      position: absolute;
+      left: 60px;
+      top: 160px;
+      width: 960px;
+      text-align: center;
+      color: #f6f1e7;
+      font-size: 54px;
+      font-weight: 800;
+    }
+    #sp-head span {
+      display: inline-block;
+    }
+    #sp-head .sp-acc {
+      color: #ffe54a;
+    }
+    .sp-block {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+      text-align: center;
+    }
+    #sp-lld {
+      top: 280px;
+    }
+    #sp-hld {
+      top: 620px;
+    }
+    .sp-code {
+      font-size: 120px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    #sp-lld .sp-code {
+      color: #e31c23;
+    }
+    #sp-hld .sp-code {
+      color: #ffe54a;
+    }
+    .sp-name {
+      margin-top: 18px;
+      font-size: 64px;
+      font-weight: 800;
+    }
+    #sp-lld .sp-name {
+      color: #e31c23;
+    }
+    #sp-hld .sp-name {
+      color: #ffe54a;
+    }
+  </style>
+  <div data-hf-id="hf-latk" id="root" data-composition-id="split" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div data-hf-id="hf-7di4" id="sp-ground"></div>
+    <div data-hf-id="hf-w0pg" id="sp-content">
+      <div data-hf-id="hf-bolf" id="sp-head"><span data-hf-id="hf-r41g" id="sp-h1">System</span> <span data-hf-id="hf-j50w" id="sp-h2">Design</span> <span data-hf-id="hf-0kqu" id="sp-h3">=</span> <span data-hf-id="hf-83ek" id="sp-h4" class="sp-acc">2 Parts</span></div>
+      <div data-hf-id="hf-nh3h" id="sp-lld" class="sp-block">
+        <div data-hf-id="hf-lix7" class="sp-code">LLD</div>
+        <div data-hf-id="hf-gwa9" class="sp-name">Low Level Design</div>
+      </div>
+      <div data-hf-id="hf-nnop" id="sp-hld" class="sp-block">
+        <div data-hf-id="hf-n8fr" class="sp-code">HLD</div>
+        <div data-hf-id="hf-nz6l" class="sp-name">High Level Design</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      ["#sp-h1", "#sp-h2", "#sp-h3", "#sp-h4"].forEach((id, i) => {
+        tl.fromTo(id, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out" }, 0.08 + i * 0.09);
+      });
+      tl.fromTo("#sp-lld", { x: -980, filter: "blur(14px)" }, { x: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 1.5);
+      tl.fromTo("#sp-hld", { x: 980, filter: "blur(14px)" }, { x: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 2.05);
+      tl.to("#sp-content", { x: -1100, filter: "blur(16px)", duration: 0.18, ease: "power3.in" }, 3.2);
+
+      window.__timelines["split"] = tl;
+    })();
+  </script>
+</template>

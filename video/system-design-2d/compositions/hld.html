@@ -1,0 +1,115 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #hd-ground {
+      position: absolute;
+      inset: 0;
+      background: #07070a;
+    }
+    #hd-content {
+      position: absolute;
+      inset: 0;
+    }
+    #hd-tag {
+      position: absolute;
+      left: 70px;
+      top: 120px;
+      height: 78px;
+      padding: 0 36px;
+      border-radius: 20px;
+      background: #ffe54a;
+      color: #15151b;
+      font-size: 40px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      border: 5px solid #15151b;
+    }
+    #hd-stack {
+      position: absolute;
+      left: 190px;
+      top: 230px;
+      width: 700px;
+    }
+    .hd-box {
+      height: 92px;
+      margin-bottom: 14px;
+      border-radius: 16px;
+      border: 5px solid #15151b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: 800;
+      box-shadow: 8px 8px 0 #15151b;
+    }
+    #hd-client { background: #ffe54a; color: #15151b; }
+    #hd-lb { background: #3bb39b; color: #15151b; }
+    #hd-app { background: #ff2d8a; color: #ffffff; }
+    #hd-cache { background: #e31c23; color: #ffffff; }
+    #hd-db { background: #f6f1e7; color: #15151b; }
+    #hd-chips {
+      position: absolute;
+      left: 70px;
+      top: 780px;
+      width: 940px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hd-chip {
+      height: 56px;
+      padding: 0 18px;
+      border-radius: 28px;
+      background: #15151b;
+      color: #f6f1e7;
+      font-size: 28px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      border: 3px solid #ffe54a;
+    }
+  </style>
+  <div data-hf-id="hf-bif5" id="root" data-composition-id="hld" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-0flr" id="hd-ground"></div>
+    <div data-hf-id="hf-8wsh" id="hd-content">
+      <div data-hf-id="hf-umap" id="hd-tag">HLD · The system grows</div>
+      <div data-hf-id="hf-y28u" id="hd-stack">
+        <div data-hf-id="hf-5pi9" id="hd-client" class="hd-box">Client</div>
+        <div data-hf-id="hf-xxzx" id="hd-lb" class="hd-box">Load Balancer</div>
+        <div data-hf-id="hf-do1v" id="hd-app" class="hd-box">App Servers</div>
+        <div data-hf-id="hf-qowr" id="hd-cache" class="hd-box">Cache</div>
+        <div data-hf-id="hf-hdzg" id="hd-db" class="hd-box">Database</div>
+      </div>
+      <div data-hf-id="hf-vioz" id="hd-chips">
+        <div data-hf-id="hf-rkf6" class="hd-chip">Scalability</div>
+        <div data-hf-id="hf-5ozw" class="hd-chip">Availability</div>
+        <div data-hf-id="hf-wk85" class="hd-chip">CAP Theorem</div>
+        <div data-hf-id="hf-kr5n" class="hd-chip">Sharding</div>
+        <div data-hf-id="hf-rf1t" class="hd-chip">SQL vs NoSQL</div>
+        <div data-hf-id="hf-dk1z" class="hd-chip">Kafka</div>
+        <div data-hf-id="hf-nzge" class="hd-chip">CDN</div>
+        <div data-hf-id="hf-4wum" class="hd-chip">Rate Limit</div>
+        <div data-hf-id="hf-6cih" class="hd-chip">API Design</div>
+        <div data-hf-id="hf-grti" class="hd-chip">Fault Tolerance</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#hd-tag", { y: -80, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 0.04);
+      tl.fromTo(".hd-box", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.5)", stagger: 0.22 }, 0.28);
+      tl.fromTo(".hd-chip", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out", stagger: 0.08 }, 1.5);
+      tl.to("#hd-content", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 4.42);
+
+      window.__timelines["hld"] = tl;
+    })();
+  </script>
+</template>

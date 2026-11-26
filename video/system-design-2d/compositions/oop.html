@@ -1,0 +1,96 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+    #op-ground {
+      position: absolute;
+      inset: 0;
+      background: #07070a;
+    }
+    #op-content {
+      position: absolute;
+      inset: 0;
+    }
+    #op-tag {
+      position: absolute;
+      left: 70px;
+      top: 140px;
+      height: 78px;
+      padding: 0 36px;
+      border-radius: 39px;
+      background: #e31c23;
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      border: 5px solid #ffffff;
+    }
+    #op-list {
+      position: absolute;
+      left: 70px;
+      top: 250px;
+      width: 940px;
+    }
+    .op-row {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: #f6f1e7;
+      font-size: 40px;
+      font-weight: 700;
+    }
+    .op-box {
+      flex: 0 0 40px;
+      width: 40px;
+      height: 40px;
+      border: 4px solid #e31c23;
+      border-radius: 8px;
+      position: relative;
+    }
+    .op-chk {
+      position: absolute;
+      left: 6px;
+      top: 10px;
+      width: 24px;
+      height: 12px;
+      border-left: 5px solid #ffe54a;
+      border-bottom: 5px solid #ffe54a;
+      transform: rotate(-45deg);
+    }
+  </style>
+  <div data-hf-id="hf-l8vf" id="root" data-composition-id="oop" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-64hc" id="op-ground"></div>
+    <div data-hf-id="hf-fc6g" id="op-content">
+      <div data-hf-id="hf-7g37" id="op-tag">LLD · OOP Concepts</div>
+      <div data-hf-id="hf-10tx" id="op-list">
+        <div data-hf-id="hf-r7z7" class="op-row"><div data-hf-id="hf-7lxl" class="op-box"><div data-hf-id="hf-iv5i" class="op-chk"></div></div>Class &amp; Object</div>
+        <div data-hf-id="hf-ivy2" class="op-row"><div data-hf-id="hf-c14t" class="op-box"><div data-hf-id="hf-jlp6" class="op-chk"></div></div>Encapsulation</div>
+        <div data-hf-id="hf-k7d6" class="op-row"><div data-hf-id="hf-d81w" class="op-box"><div data-hf-id="hf-k007" class="op-chk"></div></div>Abstraction</div>
+        <div data-hf-id="hf-w46u" class="op-row"><div data-hf-id="hf-ctqv" class="op-box"><div data-hf-id="hf-keb8" class="op-chk"></div></div>Inheritance</div>
+        <div data-hf-id="hf-zkj1" class="op-row"><div data-hf-id="hf-e0ny" class="op-box"><div data-hf-id="hf-ksm9" class="op-chk"></div></div>Polymorphism</div>
+        <div data-hf-id="hf-st6n" class="op-row"><div data-hf-id="hf-dmcx" class="op-box"><div data-hf-id="hf-l6xa" class="op-chk"></div></div>Interface &amp; Abstract Class</div>
+        <div data-hf-id="hf-q086" class="op-row"><div data-hf-id="hf-eta0" class="op-box"><div data-hf-id="hf-ll8b" class="op-chk"></div></div>Association / Composition</div>
+        <div data-hf-id="hf-bk9l" class="op-row"><div data-hf-id="hf-eeyz" class="op-box"><div data-hf-id="hf-lzjc" class="op-chk"></div></div>Overloading &amp; Overriding</div>
+        <div data-hf-id="hf-vo0a" class="op-row"><div data-hf-id="hf-flw2" class="op-box"><div data-hf-id="hf-mdud" class="op-chk"></div></div>SOLID Principles</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#op-tag", { x: -420, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.04);
+      tl.fromTo(".op-row", { opacity: 0, x: -36, filter: "blur(6px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.28, ease: "expo.out", stagger: 0.12 }, 0.22);
+      tl.fromTo(".op-chk", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.16, ease: "back.out(2)", stagger: 0.12 }, 0.34);
+      tl.to("#op-content", { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 2.02);
+
+      window.__timelines["oop"] = tl;
+    })();
+  </script>
+</template>
